@@ -1,10 +1,8 @@
 import { Link } from "react-router-dom";
 import { Mail, Phone, MapPin } from "lucide-react";
 import logo from "@/assets/logo.png";
-
 export function Footer() {
-  return (
-    <footer className="border-t border-border bg-primary text-primary-foreground">
+  return <footer className="border-t border-border bg-primary text-primary-foreground">
       <div className="container py-12 lg:py-16">
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           {/* Logo and Description */}
@@ -84,7 +82,7 @@ export function Footer() {
 
         <div className="mt-12 pt-8 border-t border-primary-foreground/20">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-primary-foreground/70">
-            <p>© 2024 VFS Cabo Verde. Todos os direitos reservados.</p>
+            <p>© 2026 VFS GLOBAL. Todos os direitos reservados.</p>
             <div className="flex gap-6">
               <Link to="#" className="hover:text-primary-foreground transition-colors">
                 Política de Privacidade
@@ -96,6 +94,5 @@ export function Footer() {
           </div>
         </div>
       </div>
-    </footer>
-  );
+    </footer>;
 }

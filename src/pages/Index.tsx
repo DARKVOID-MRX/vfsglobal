@@ -164,35 +164,7 @@ export default function Index() {
       </section>
 
       {/* Locations Section */}
-      <section className="py-16 lg:py-24 bg-background">
-        <div className="container">
-          <div className="text-center mb-12">
-            
-            
-          </div>
-
-          <div className="grid gap-6 md:grid-cols-2 max-w-3xl mx-auto">
-            
-
-            <div className="p-6 rounded-2xl bg-card border-2 border-border hover:border-accent/50 hover:shadow-soft-lg transition-all duration-300">
-              <div className="flex items-start gap-4">
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary text-primary-foreground shrink-0">
-                  <MapPin className="h-6 w-6" />
-                </div>
-                <div>
-                  <h3 className="font-semibold text-foreground mb-1">Mindelo</h3>
-                  <p className="text-sm text-muted-foreground mb-3">
-                    Avenida da Liberdade, 45
-                  </p>
-                  <p className="text-sm text-muted-foreground">
-                    Segunda a Sexta: 08:00 - 16:00
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      
 
       {/* CTA Section */}
       <section className="py-16 lg:py-24 bg-hero relative overflow-hidden">
