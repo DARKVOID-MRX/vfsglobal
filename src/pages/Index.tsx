@@ -57,7 +57,7 @@ export default function Index() {
         backgroundImage: "url(\"/lovable-uploads/1217cca9-faa1-433e-b7ba-e17efc81a147.jpg\")"
       }} />
         <div className="container relative py-20 lg:py-32">
-          <div className="max-w-3xl mx-auto text-center">
+          <div className="max-w-3xl mx-auto text-center text-primary">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary-foreground/10 border border-primary-foreground/20 text-primary-foreground text-sm font-medium mb-6 animate-fade-in">
               <Globe className="h-4 w-4" />
               Serviço Oficial de Vistos Cabo Verde - Portugal
