@@ -7,22 +7,22 @@
 @layer base {
   :root {
     --background: 210 20% 98%;
-    --foreground: 215 25% 15%;
+    --foreground: 203 55% 20%;
 
     --card: 0 0% 100%;
-    --card-foreground: 215 25% 15%;
+    --card-foreground: 203 55% 20%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 215 25% 15%;
+    --popover-foreground: 203 55% 20%;
 
-    --primary: 215 80% 25%;
+    --primary: 203 55% 25%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 210 15% 95%;
-    --secondary-foreground: 215 25% 15%;
+    --secondary: 203 15% 95%;
+    --secondary-foreground: 203 55% 20%;
 
-    --muted: 210 15% 92%;
-    --muted-foreground: 215 15% 45%;
+    --muted: 203 15% 92%;
+    --muted-foreground: 203 20% 45%;
 
     --accent: 28 95% 55%;
     --accent-foreground: 0 0% 100%;
@@ -30,9 +30,9 @@
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 214 20% 88%;
-    --input: 214 20% 88%;
-    --ring: 215 80% 25%;
+    --border: 203 20% 88%;
+    --input: 203 20% 88%;
+    --ring: 203 55% 25%;
 
     --radius: 0.75rem;
 
@@ -43,18 +43,18 @@
     --sidebar-accent: 240 4.8% 95.9%;
     --sidebar-accent-foreground: 240 5.9% 10%;
     --sidebar-border: 220 13% 91%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-ring: 203 55% 45%;
 
     /* Custom gradients */
-    --gradient-hero: linear-gradient(135deg, hsl(215 80% 25%) 0%, hsl(215 85% 35%) 50%, hsl(210 70% 45%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(203 55% 22%) 0%, hsl(203 50% 30%) 50%, hsl(203 45% 38%) 100%);
     --gradient-accent: linear-gradient(135deg, hsl(28 95% 55%) 0%, hsl(25 90% 50%) 100%);
     --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(210 20% 98%) 100%);
     
     /* Shadows */
-    --shadow-sm: 0 1px 2px 0 hsl(215 25% 15% / 0.05);
-    --shadow-md: 0 4px 6px -1px hsl(215 25% 15% / 0.1), 0 2px 4px -2px hsl(215 25% 15% / 0.1);
-    --shadow-lg: 0 10px 15px -3px hsl(215 25% 15% / 0.1), 0 4px 6px -4px hsl(215 25% 15% / 0.1);
-    --shadow-xl: 0 20px 25px -5px hsl(215 25% 15% / 0.1), 0 8px 10px -6px hsl(215 25% 15% / 0.1);
+    --shadow-sm: 0 1px 2px 0 hsl(203 55% 20% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(203 55% 20% / 0.1), 0 2px 4px -2px hsl(203 55% 20% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(203 55% 20% / 0.1), 0 4px 6px -4px hsl(203 55% 20% / 0.1);
+    --shadow-xl: 0 20px 25px -5px hsl(203 55% 20% / 0.1), 0 8px 10px -6px hsl(203 55% 20% / 0.1);
     --shadow-accent: 0 4px 14px 0 hsl(28 95% 55% / 0.35);
   }
 
