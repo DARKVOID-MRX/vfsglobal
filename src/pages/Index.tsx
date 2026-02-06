@@ -54,15 +54,15 @@ export default function Index() {
       {/* Hero Section */}
       <section className="relative bg-hero overflow-hidden">
         <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC4wNSI+PGNpcmNsZSBjeD0iMzAiIGN5PSIzMCIgcj0iMiIvPjwvZz48L2c+PC9zdmc+')] opacity-50" style={{
-        backgroundImage: "url(\"/lovable-uploads/9241c2ed-120a-42f6-ba78-3fe73697cd75.png\")"
+        backgroundImage: "url(\"/lovable-uploads/1217cca9-faa1-433e-b7ba-e17efc81a147.jpg\")"
       }} />
         <div className="container relative py-20 lg:py-32">
           <div className="max-w-3xl mx-auto text-center text-primary">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary-foreground/10 border border-primary-foreground/20 text-primary-foreground text-sm font-medium mb-6 animate-fade-in">
               <Globe className="h-4 w-4" />
-              Serviço Oficial de Vistos para regularização de mão de obra em Portugal        
+              Serviço Oficial de Vistos Cabo Verde - Portugal
             </div>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-primary-foreground mb-6 leading-tight animate-slide-up">
+            <h1 className="text-4xl md:text-5xl font-bold text-primary-foreground mb-6 leading-tight animate-slide-up lg:text-7xl">
               Agende o seu Visto para Portugal
             </h1>
             <p className="text-lg md:text-xl text-primary-foreground/80 mb-8 max-w-2xl mx-auto animate-slide-up">
