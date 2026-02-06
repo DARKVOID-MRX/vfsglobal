@@ -12,7 +12,7 @@ export function Footer() {
                 <img src={logo} alt="VFS Logo" className="h-full w-full object-contain" />
               </div>
               <div>
-                <p className="text-lg font-bold">VFS Cabo Verde</p>
+                <p className="text-lg font-bold">VFS GLOBAL</p>
                 <p className="text-xs text-primary-foreground/70">Agendamento de Vistos</p>
               </div>
             </Link>
