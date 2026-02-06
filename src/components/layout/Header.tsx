@@ -1,11 +1,12 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Menu, X, Globe, FileText, Calendar, Phone } from "lucide-react";
+import { Menu, X, FileText, Calendar, Phone, Home } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import logo from "@/assets/logo.png";
 
 const navigation = [
-  { name: "Início", href: "/", icon: Globe },
+  { name: "Início", href: "/", icon: Home },
   { name: "Agendar", href: "/agendar", icon: Calendar },
   { name: "Documentos", href: "/documentos", icon: FileText },
   { name: "Contactos", href: "/contactos", icon: Phone },
@@ -19,11 +20,9 @@ export function Header() {
     <header className="sticky top-0 z-50 w-full border-b border-border/50 bg-card/95 backdrop-blur supports-[backdrop-filter]:bg-card/80">
       <nav className="container flex h-16 items-center justify-between lg:h-20">
         <Link to="/" className="flex items-center gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary">
-            <Globe className="h-5 w-5 text-primary-foreground" />
-          </div>
+          <img src={logo} alt="VFS Logo" className="h-12 w-12 object-contain" />
           <div className="hidden sm:block">
-            <p className="text-lg font-bold text-foreground">Vistos CV-PT</p>
+            <p className="text-lg font-bold text-foreground">VFS Cabo Verde</p>
             <p className="text-xs text-muted-foreground">Agendamento de Vistos</p>
           </div>
         </Link>

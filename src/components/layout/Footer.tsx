@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
-import { Globe, Mail, Phone, MapPin } from "lucide-react";
+import { Mail, Phone, MapPin } from "lucide-react";
+import logo from "@/assets/logo.png";
 
 export function Footer() {
   return (
@@ -9,11 +10,11 @@ export function Footer() {
           {/* Logo and Description */}
           <div className="space-y-4">
             <Link to="/" className="flex items-center gap-3">
-              <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary-foreground">
-                <Globe className="h-5 w-5 text-primary" />
+              <div className="h-12 w-12 rounded-full bg-primary-foreground p-1">
+                <img src={logo} alt="VFS Logo" className="h-full w-full object-contain" />
               </div>
               <div>
-                <p className="text-lg font-bold">Vistos CV-PT</p>
+                <p className="text-lg font-bold">VFS Cabo Verde</p>
                 <p className="text-xs text-primary-foreground/70">Agendamento de Vistos</p>
               </div>
             </Link>
@@ -75,7 +76,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="h-4 w-4 shrink-0" />
-                <span>info@vistoscvpt.cv</span>
+                <span>info@vfscaboverde.cv</span>
               </li>
             </ul>
           </div>
@@ -83,7 +84,7 @@ export function Footer() {
 
         <div className="mt-12 pt-8 border-t border-primary-foreground/20">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-primary-foreground/70">
-            <p>© 2024 Vistos CV-PT. Todos os direitos reservados.</p>
+            <p>© 2024 VFS Cabo Verde. Todos os direitos reservados.</p>
             <div className="flex gap-6">
               <Link to="#" className="hover:text-primary-foreground transition-colors">
                 Política de Privacidade
