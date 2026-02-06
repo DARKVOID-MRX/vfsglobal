@@ -13,7 +13,7 @@ export function Footer() {
               </div>
               <div>
                 <p className="text-lg font-bold">VFS GLOBAL</p>
-                <p className="text-xs text-primary-foreground/70">Agendamento de Vistos</p>
+                
               </div>
             </Link>
             <p className="text-sm text-primary-foreground/80 leading-relaxed">
