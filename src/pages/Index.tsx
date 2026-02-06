@@ -168,10 +168,7 @@ export default function Index() {
         <div className="container">
           <div className="text-center mb-12">
             
-            <p className="text-muted-foreground max-w-2xl mx-auto">
-              Temos centros de atendimento nas principais cidades de Cabo Verde
-              para melhor servi-lo.
-            </p>
+            
           </div>
 
           <div className="grid gap-6 md:grid-cols-2 max-w-3xl mx-auto">
