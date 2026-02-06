@@ -1,74 +1,56 @@
 import { Link } from "react-router-dom";
 import { Layout } from "@/components/layout/Layout";
 import { Button } from "@/components/ui/button";
-import {
-  Calendar,
-  FileText,
-  Clock,
-  Shield,
-  CheckCircle2,
-  ArrowRight,
-  Globe,
-  Users,
-  MapPin,
-} from "lucide-react";
-
-const features = [
-  {
-    icon: Calendar,
-    title: "Agendamento Online",
-    description: "Marque o seu atendimento de forma rápida e conveniente, 24 horas por dia.",
-  },
-  {
-    icon: Clock,
-    title: "Processo Rápido",
-    description: "Procedimento simplificado para otimizar o seu tempo e garantir eficiência.",
-  },
-  {
-    icon: Shield,
-    title: "Seguro e Confiável",
-    description: "Pagamentos seguros e dados protegidos com as melhores práticas de segurança.",
-  },
-  {
-    icon: FileText,
-    title: "Documentação Clara",
-    description: "Lista completa de documentos necessários para cada tipo de visto.",
-  },
-];
-
-const steps = [
-  {
-    number: "01",
-    title: "Escolha o Tipo de Visto",
-    description: "Selecione o visto adequado à sua viagem: turismo, trabalho, estudos ou negócios.",
-  },
-  {
-    number: "02",
-    title: "Preencha os Dados",
-    description: "Insira as suas informações pessoais conforme o passaporte.",
-  },
-  {
-    number: "03",
-    title: "Agende o Atendimento",
-    description: "Escolha a data, hora e local mais conveniente para si.",
-  },
-  {
-    number: "04",
-    title: "Efetue o Pagamento",
-    description: "Pague de forma segura e receba a confirmação por email.",
-  },
-];
-
-const stats = [
-  { value: "50K+", label: "Vistos Processados" },
-  { value: "98%", label: "Taxa de Aprovação" },
-  { value: "24h", label: "Resposta Média" },
-  { value: "2", label: "Centros de Atendimento" },
-];
-
+import { Calendar, FileText, Clock, Shield, CheckCircle2, ArrowRight, Globe, Users, MapPin } from "lucide-react";
+const features = [{
+  icon: Calendar,
+  title: "Agendamento Online",
+  description: "Marque o seu atendimento de forma rápida e conveniente, 24 horas por dia."
+}, {
+  icon: Clock,
+  title: "Processo Rápido",
+  description: "Procedimento simplificado para otimizar o seu tempo e garantir eficiência."
+}, {
+  icon: Shield,
+  title: "Seguro e Confiável",
+  description: "Pagamentos seguros e dados protegidos com as melhores práticas de segurança."
+}, {
+  icon: FileText,
+  title: "Documentação Clara",
+  description: "Lista completa de documentos necessários para cada tipo de visto."
+}];
+const steps = [{
+  number: "01",
+  title: "Escolha o Tipo de Visto",
+  description: "Selecione o visto adequado à sua viagem: turismo, trabalho, estudos ou negócios."
+}, {
+  number: "02",
+  title: "Preencha os Dados",
+  description: "Insira as suas informações pessoais conforme o passaporte."
+}, {
+  number: "03",
+  title: "Agende o Atendimento",
+  description: "Escolha a data, hora e local mais conveniente para si."
+}, {
+  number: "04",
+  title: "Efetue o Pagamento",
+  description: "Pague de forma segura e receba a confirmação por email."
+}];
+const stats = [{
+  value: "50K+",
+  label: "Vistos Processados"
+}, {
+  value: "98%",
+  label: "Taxa de Aprovação"
+}, {
+  value: "24h",
+  label: "Resposta Média"
+}, {
+  value: "2",
+  label: "Centros de Atendimento"
+}];
 export default function Index() {
-  return (
-    <Layout>
+  return <Layout>
       {/* Hero Section */}
       <section className="relative bg-hero overflow-hidden">
         <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC4wNSI+PGNpcmNsZSBjeD0iMzAiIGN5PSIzMCIgcj0iMiIvPjwvZz48L2c+PC9zdmc+')] opacity-50" />
@@ -102,10 +84,7 @@ export default function Index() {
         {/* Wave decoration */}
         <div className="absolute bottom-0 left-0 right-0">
           <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path
-              d="M0 120L60 105C120 90 240 60 360 45C480 30 600 30 720 37.5C840 45 960 60 1080 67.5C1200 75 1320 75 1380 75L1440 75V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z"
-              fill="hsl(210, 20%, 98%)"
-            />
+            <path d="M0 120L60 105C120 90 240 60 360 45C480 30 600 30 720 37.5C840 45 960 60 1080 67.5C1200 75 1320 75 1380 75L1440 75V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z" fill="hsl(210, 20%, 98%)" />
           </svg>
         </div>
       </section>
@@ -114,14 +93,12 @@ export default function Index() {
       <section className="py-12 bg-background">
         <div className="container">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-            {stats.map((stat) => (
-              <div key={stat.label} className="text-center">
+            {stats.map(stat => <div key={stat.label} className="text-center">
                 <p className="text-3xl md:text-4xl font-bold text-accent mb-1">
                   {stat.value}
                 </p>
                 <p className="text-sm text-muted-foreground">{stat.label}</p>
-              </div>
-            ))}
+              </div>)}
           </div>
         </div>
       </section>
@@ -131,7 +108,7 @@ export default function Index() {
         <div className="container">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-              Por que escolher o nosso serviço?
+              Por que escolher o agendamento online?
             </h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
               Oferecemos um serviço completo e profissional para tornar o processo
@@ -140,18 +117,13 @@ export default function Index() {
           </div>
 
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-            {features.map((feature) => (
-              <div
-                key={feature.title}
-                className="group p-6 rounded-2xl bg-card border-2 border-border hover:border-accent/50 hover:shadow-soft-lg transition-all duration-300"
-              >
+            {features.map(feature => <div key={feature.title} className="group p-6 rounded-2xl bg-card border-2 border-border hover:border-accent/50 hover:shadow-soft-lg transition-all duration-300">
                 <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-accent/10 text-accent mb-4 group-hover:bg-accent group-hover:text-accent-foreground transition-colors">
                   <feature.icon className="h-6 w-6" />
                 </div>
                 <h3 className="font-semibold text-foreground mb-2">{feature.title}</h3>
                 <p className="text-sm text-muted-foreground">{feature.description}</p>
-              </div>
-            ))}
+              </div>)}
           </div>
         </div>
       </section>
@@ -170,18 +142,14 @@ export default function Index() {
           </div>
 
           <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
-            {steps.map((step, index) => (
-              <div key={step.number} className="relative">
+            {steps.map((step, index) => <div key={step.number} className="relative">
                 <div className="text-6xl font-bold text-accent/20 mb-4">
                   {step.number}
                 </div>
                 <h3 className="font-semibold text-foreground mb-2">{step.title}</h3>
                 <p className="text-sm text-muted-foreground">{step.description}</p>
-                {index < steps.length - 1 && (
-                  <div className="hidden lg:block absolute top-8 right-0 w-full h-0.5 bg-border -z-10 translate-x-1/2" />
-                )}
-              </div>
-            ))}
+                {index < steps.length - 1 && <div className="hidden lg:block absolute top-8 right-0 w-full h-0.5 bg-border -z-10 translate-x-1/2" />}
+              </div>)}
           </div>
 
           <div className="text-center mt-12">
@@ -267,6 +235,5 @@ export default function Index() {
           </div>
         </div>
       </section>
-    </Layout>
-  );
+    </Layout>;
 }
