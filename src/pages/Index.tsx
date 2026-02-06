@@ -60,7 +60,7 @@ export default function Index() {
           <div className="max-w-3xl mx-auto text-center text-primary">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary-foreground/10 border border-primary-foreground/20 text-primary-foreground text-sm font-medium mb-6 animate-fade-in">
               <Globe className="h-4 w-4" />
-              Serviço Oficial de Vistos Cabo Verde - Portugal
+              Serviço Oficial de Vistos para regularização de mão de obra em Portugal        
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-primary-foreground mb-6 leading-tight animate-slide-up">
               Agende o seu Visto para Portugal
