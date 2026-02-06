@@ -54,7 +54,7 @@ export default function Index() {
       {/* Hero Section */}
       <section className="relative bg-hero overflow-hidden">
         <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC4wNSI+PGNpcmNsZSBjeD0iMzAiIGN5PSIzMCIgcj0iMiIvPjwvZz48L2c+PC9zdmc+')] opacity-50" style={{
-        backgroundImage: "url(\"/lovable-uploads/790ff14a-5782-44c4-9c1b-e7cd1f94ea90.png\")"
+        backgroundImage: "url(\"/lovable-uploads/9241c2ed-120a-42f6-ba78-3fe73697cd75.png\")"
       }} />
         <div className="container relative py-20 lg:py-32">
           <div className="max-w-3xl mx-auto text-center text-primary">
