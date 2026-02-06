@@ -30,7 +30,7 @@ export function Header() {
           <img src={logo} alt="VFS Logo" className="h-12 w-12 object-contain" />
           <div className="hidden sm:block">
             <p className="text-lg font-bold text-foreground">VFS GLOBAL</p>
-            <p className="text-xs text-muted-foreground">Agendamento de Vistos</p>
+            
           </div>
         </Link>
 
