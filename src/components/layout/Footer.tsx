@@ -52,10 +52,10 @@ export function Footer() {
           <div>
             <h3 className="font-semibold mb-4">Tipos de Visto</h3>
             <ul className="space-y-2.5 text-sm text-primary-foreground/80">
-              <li>Visto de Turismo</li>
+              <li>Visto de Procura trabalho</li>
               <li>Visto de Trabalho</li>
               <li>Visto de Estudante</li>
-              <li>Visto de Negócios</li>
+              <li>Visto de Turismo</li>
               <li>Reagrupamento Familiar</li>
             </ul>
           </div>
