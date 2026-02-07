@@ -66,7 +66,7 @@ export function Footer() {
             <ul className="space-y-3 text-sm text-primary-foreground/80">
               <li className="flex items-start gap-3">
                 <MapPin className="h-4 w-4 mt-0.5 shrink-0" />
-                <span>Rua do Consulado, Praia, Cabo Verde</span>
+                <span>Avenida Jorge Barbosa, Praia Shopping (1.º piso)</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="h-4 w-4 shrink-0" />
