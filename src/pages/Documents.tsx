@@ -17,8 +17,8 @@ import { cn } from "@/lib/utils";
 
 const visaDocuments = [
   {
-    id: "turismo",
-    name: "Visto de Turismo",
+    id: "Visto de procura de trabalho",
+    name: "Visto de procura de trabalho",
     icon: Plane,
     documents: [
       "Passaporte válido (mínimo 6 meses)",
