@@ -185,7 +185,7 @@ export function PersonalDataStep({ onNext, onBack }: PersonalDataStepProps) {
               onChange={(e) => handleChange("phone", e.target.value)}
               onBlur={() => handleBlur("phone")}
               className={inputClasses(!!errors.phone)}
-              placeholder="+238 XXX XXXX"
+              placeholder="+238 5978536"
             />
             {errors.phone && (
               <p className="text-sm text-destructive flex items-center gap-1">
