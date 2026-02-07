@@ -222,7 +222,7 @@ export function PersonalDataStep({ onNext, onBack }: PersonalDataStepProps) {
             onChange={(e) => handleChange("passportNumber", e.target.value.toUpperCase())}
             onBlur={() => handleBlur("passportNumber")}
             className={inputClasses(!!errors.passportNumber)}
-            placeholder="AB123456"
+            placeholder="PA123456"
           />
           {errors.passportNumber && (
             <p className="text-sm text-destructive flex items-center gap-1">
