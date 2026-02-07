@@ -6,7 +6,7 @@ import { Calendar } from "@/components/ui/calendar";
 import { Label } from "@/components/ui/label";
 import { ChevronLeft, ChevronRight, MapPin, Clock, AlertCircle } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { format, addDays, isWeekend } from "date-fns";
+import { format, isWeekend } from "date-fns";
 import { pt } from "date-fns/locale";
 
 interface AppointmentStepProps {
@@ -54,11 +54,16 @@ export function AppointmentStep({ onNext, onBack }: AppointmentStepProps) {
     onNext();
   };
 
-  // Disable past dates and weekends
+  // Only allow dates between March 9-12, 2026 (excluding weekends)
   const disabledDays = (date: Date) => {
-    const today = new Date();
-    today.setHours(0, 0, 0, 0);
-    return date < addDays(today, 1) || isWeekend(date);
+    const startDate = new Date(2026, 2, 9); // March 9, 2026
+    const endDate = new Date(2026, 2, 12); // March 12, 2026
+
+    startDate.setHours(0, 0, 0, 0);
+    endDate.setHours(23, 59, 59, 999);
+    date.setHours(0, 0, 0, 0);
+
+    return date < startDate || date > endDate || isWeekend(date);
   };
 
   return (
@@ -120,8 +125,8 @@ export function AppointmentStep({ onNext, onBack }: AppointmentStepProps) {
                 disabled={disabledDays}
                 locale={pt}
                 className="pointer-events-auto"
-                fromDate={addDays(new Date(), 1)}
-                toDate={addDays(new Date(), 90)}
+                fromDate={new Date(2026, 2, 9)}
+                toDate={new Date(2026, 2, 12)}
               />
             </div>
             {errors.date && (
