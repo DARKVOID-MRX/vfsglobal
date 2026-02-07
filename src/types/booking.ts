@@ -56,7 +56,7 @@ export const visaTypes = [
 ];
 
 export const locations = [
-  { id: "praia", name: "Praia", address: "Rua do Consulado, Platô" },
+  { id: "praia", name: "Praia", address: "Avenida Jorge Barbosa, Praia Shopping (1.º piso)" },
   { id: "mindelo", name: "Mindelo", address: "Avenida da Liberdade, 45" },
 ];
 
