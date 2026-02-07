@@ -30,7 +30,7 @@ const contactInfo = [
   {
     icon: Phone,
     title: "Telefone",
-    lines: ["Praia: +238 XXX XXXX", "Mindelo: +238 XXX XXXX"],
+    lines: ["Praia: +238 5978536", "Mindelo: +238 9125369"],
   },
   {
     icon: Mail,
