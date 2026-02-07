@@ -81,6 +81,17 @@ export function Footer() {
         </div>
 
         <div className="mt-12 pt-8 border-t border-primary-foreground/20">
+          <div className="mb-8">
+            <h3 className="font-semibold text-primary-foreground mb-6 text-center">Apoiantes</h3>
+            <div className="flex flex-wrap justify-center items-center gap-6">
+              <img src="/apoiantes/p1.png" alt="República Portuguesa" className="h-16 object-contain" />
+              <img src="/apoiantes/p2.png" alt="Compete 2020" className="h-16 object-contain" />
+              <img src="/apoiantes/p3.png" alt="Portugal 2020" className="h-16 object-contain" />
+              <img src="/apoiantes/p4.png" alt="União Europeia" className="h-16 object-contain" />
+              <img src="/apoiantes/p5.png" alt="AIMA" className="h-16 object-contain" />
+            </div>
+          </div>
+
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-primary-foreground/70">
             <p>© 2026 VFS GLOBAL. Todos os direitos reservados.</p>
             <div className="flex gap-6">
