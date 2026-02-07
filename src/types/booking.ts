@@ -19,10 +19,10 @@ export interface BookingData {
 
 export const visaTypes = [
   {
-    id: "turismo",
-    name: "Visto de Turismo",
-    description: "Para viagens de lazer e turismo até 90 dias",
-    price: "€80",
+    id: "Visto de procura de trabalho",
+    name: "Visto de procura de trabalho",
+    description: "Para viagens de procura de trabalho até 90 dias",
+    price: "€83",
     duration: "Até 90 dias",
   },
   {
