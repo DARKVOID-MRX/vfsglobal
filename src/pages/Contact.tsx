@@ -20,7 +20,7 @@ const contactInfo = [
   {
     icon: MapPin,
     title: "Endereço - Praia",
-    lines: ["Rua do Consulado, Platô", "Cidade da Praia, Santiago", "Cabo Verde"],
+    lines: ["Avenida Jorge Barbosa, Praia Shopping (1.º piso)"],
   },
   {
     icon: MapPin,
