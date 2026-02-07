@@ -19,39 +19,32 @@ export interface BookingData {
 
 export const visaTypes = [
   {
-    id: "Visto de procura de trabalho",
-    name: "Visto de procura de trabalho",
-    description: "Para viagens de procura de trabalho até 90 dias",
-    price: "€83",
-    duration: "Até 90 dias",
-  },
-  {
     id: "trabalho",
     name: "Visto de Trabalho",
     description: "Para exercer atividade profissional em Portugal",
-    price: "€90",
+    price: "€44,10",
     duration: "1 ano (renovável)",
   },
   {
-    id: "estudante",
-    name: "Visto de Estudante",
-    description: "Para estudos em instituições portuguesas",
-    price: "€75",
-    duration: "Duração do curso",
-  },
-  {
-    id: "negocios",
-    name: "Visto de Negócios",
-    description: "Para reuniões e atividades comerciais",
-    price: "€80",
+    id: "procura-trabalho",
+    name: "Visto de Procura de Trabalho",
+    description: "Para viagens de procura de trabalho até 90 dias",
+    price: "€44,10",
     duration: "Até 90 dias",
   },
   {
-    id: "reagrupamento",
-    name: "Reagrupamento Familiar",
-    description: "Para reunir-se com familiares em Portugal",
-    price: "€90",
-    duration: "1 ano (renovável)",
+    id: "estudante",
+    name: "Visto de Estudo/Estudante",
+    description: "Para estudos em instituições portuguesas",
+    price: "€44,10",
+    duration: "Duração do curso",
+  },
+  {
+    id: "turismo",
+    name: "Visto de Turismo",
+    description: "Para viagens de turismo até 90 dias",
+    price: "€44,10",
+    duration: "Até 90 dias",
   },
 ];
 
